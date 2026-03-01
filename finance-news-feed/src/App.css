@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container{
+  background-color:#0a0f1e;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.search-input{
+  display: flex;
+  justify-content: center;
+  padding-top: 1px;
+  padding-bottom: 20px;
+}
